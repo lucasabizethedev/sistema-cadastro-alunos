@@ -1,17 +1,24 @@
-# 📚 Sistema de Cadastro e Média de Alunos
+# 🎓 Sistema de Gestão de Alunos (Full Stack - Java & SQL)
 
-Projeto desenvolvido em **Java** para a disciplina de **Análise e Desenvolvimento de Sistemas (ADS)**. O programa solicita notas de um aluno, calcula a média aritmética e exibe se o estudante foi aprovado ou reprovado.
+Este projeto foi desenvolvido como parte do curso de **Análise e Desenvolvimento de Sistemas (ADS)**. Ele combina uma aplicação lógica em Java com uma estrutura de banco de dados robusta em MySQL.
 
-## 🚀 Funcionalidades
-* Entrada de dados via console.
-* Cálculo automático de média.
-* Verificação de status acadêmico (Aprovado/Reprovado).
+## 💻 Sobre o Projeto
+O sistema automatiza o processo de cálculo de médias escolares, validando se o aluno foi aprovado ou reprovado, e fornece a estrutura necessária para salvar esses dados permanentemente.
 
-## 🛠️ Tecnologias Utilizadas
-* **Linguagem:** Java
-* **IDE:** IntelliJ IDEA / VS Code
+## 🛠️ Tecnologias e Ferramentas
+* **Linguagem:** Java (Lógica e Processamento)
+* **Banco de Dados:** MySQL (Armazenamento de Dados)
+* **IDEs:** IntelliJ IDEA e MySQL Workbench
 * **Versionamento:** Git & GitHub
 
+## 📂 Estrutura de Arquivos
+* `SistemaAlunos.java`: Contém o código-fonte em Java para entrada de notas e cálculo de médias.
+* `database.sql`: Script SQL completo para criar o banco de dados `sistema_escolar` e a tabela `alunos`.
+
+## 🚀 Como Executar
+1. **Banco de Dados:** Execute o arquivo `.sql` no seu MySQL Workbench para criar a estrutura.
+2. **Java:** Compile e rode o arquivo `.java`. O sistema processará as notas e exibirá o status final do aluno.
+
+---
 ## 👤 Autor
-* **Lucas Abizethe**# sistema-cadastro-alunos
-Projeto de estudo em Java para o curso de ADS.
+**Lucas Abizethe** _Estudante de Análise e Desenvolvimento de Sistemas_
