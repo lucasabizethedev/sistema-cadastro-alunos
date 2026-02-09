@@ -1,0 +1,17 @@
+# 📚 Sistema de Cadastro e Média de Alunos
+
+Projeto desenvolvido em **Java** para a disciplina de **Análise e Desenvolvimento de Sistemas (ADS)**. O programa solicita notas de um aluno, calcula a média aritmética e exibe se o estudante foi aprovado ou reprovado.
+
+## 🚀 Funcionalidades
+* Entrada de dados via console.
+* Cálculo automático de média.
+* Verificação de status acadêmico (Aprovado/Reprovado).
+
+## 🛠️ Tecnologias Utilizadas
+* **Linguagem:** Java
+* **IDE:** IntelliJ IDEA / VS Code
+* **Versionamento:** Git & GitHub
+
+## 👤 Autor
+* **Lucas Abizethe**# sistema-cadastro-alunos
+Projeto de estudo em Java para o curso de ADS.
